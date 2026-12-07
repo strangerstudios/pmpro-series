@@ -3,7 +3,7 @@ Contributors: strangerstudios
 Tags: series, drip feed, serial, delayed, limited, memberships
 Requires at least: 5.2
 Tested up to: 7.1
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -62,6 +62,12 @@ Data Structure
 Please post it in the issues section of GitHub and we'll fix it as soon as we can. Thanks for helping. https://github.com/strangerstudios/pmpro-series/issues
 
 == Changelog ==
+= 1.0.4 - 2026-12-07 =
+* BUG FIX: Draft, scheduled and private posts, and posts in unpublished series, are no longer shown in Member Links or included in New Series Content emails. #127 (@dparker1005)
+* BUG FIX: Fixed series posts in Member Links missing the `pmpro_list_item` class. #128 (@dparker1005)
+* BUG FIX: Members with access to a series now see the series description above the list of series posts again. Review your series descriptions if they were written only for non-members. #129 (@dparker1005)
+* BUG FIX: The `pmpros_days_left_message` filter now receives the member days for the series that unlocks the post soonest. #130 (@dparker1005)
+
 = 1.0.3 - 2026-11-19 =
 * ENHANCEMENT: Added the `pmpro_series_new_content_email_post_list` filter to customize the list of posts in the New Series Content email. #125 (@dparker1005)
 
