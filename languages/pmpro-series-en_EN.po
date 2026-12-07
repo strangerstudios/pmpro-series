@@ -2,17 +2,17 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Series plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Series 1.0.3\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-19T15:05:34+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-07T15:42:29+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Series 1.0.4\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-series\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #: classes/class.pmproseries.php:30
 #: classes/class.pmproseries.php:43
@@ -251,6 +251,7 @@ msgstr "This content is part of the %s series. You will gain access on day %s of
 #: pmpro-series.php:348
 #: pmpro-series.php:400
 #: pmpro-series.php:412
+#: pmpro-series.php:414
 #, php-format
 msgid "This content is part of the %s series."
 msgstr "This content is part of the %s series."
@@ -311,17 +312,17 @@ msgid "Paid Memberships Pro - Series Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-series.php
+#: pmpro-series.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-series-for-drip-feed-content/"
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-series.php
+#: pmpro-series.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-series.php
+#: pmpro-series.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -399,6 +400,7 @@ msgstr ""
 #: pmpro-series.php:341
 #: pmpro-series.php:393
 #: pmpro-series.php:405
+#: pmpro-series.php:407
 #, php-format
 msgid "This content is part of the %1$s series. You will gain access on %2$s."
 msgstr ""
@@ -406,26 +408,29 @@ msgstr ""
 #: pmpro-series.php:358
 #: pmpro-series.php:410
 #: pmpro-series.php:422
+#: pmpro-series.php:424
 #, php-format
 msgid "This content is part of the following series: %s"
 msgstr ""
 
 #: pmpro-series.php:445
 #: pmpro-series.php:516
-#: classes/email-templates/class-pmpro-email-template-new-content.php:72
 #: pmpro-series.php:532
+#: pmpro-series.php:544
+#: pmpro-series.php:547
+#: classes/email-templates/class-pmpro-email-template-new-content.php:72
 #: classes/email-templates/class-pmpro-email-template-new-content.php:74
 #: classes/email-templates/class-pmpro-email-template-new-content.php:78
-#: pmpro-series.php:544
 msgid "New content is available at !!sitename!!"
 msgstr ""
 
 #: pmpro-series.php:446
 #: pmpro-series.php:517
-#: classes/email-templates/class-pmpro-email-template-new-content.php:50
 #: pmpro-series.php:533
-#: classes/email-templates/class-pmpro-email-template-new-content.php:54
 #: pmpro-series.php:545
+#: pmpro-series.php:548
+#: classes/email-templates/class-pmpro-email-template-new-content.php:50
+#: classes/email-templates/class-pmpro-email-template-new-content.php:54
 msgid "New Series Content Notification"
 msgstr ""
 
@@ -433,6 +438,7 @@ msgstr ""
 #: pmpro-series.php:548
 #: pmpro-series.php:583
 #: pmpro-series.php:595
+#: pmpro-series.php:598
 msgid "Settings"
 msgstr ""
 
@@ -440,6 +446,7 @@ msgstr ""
 #: pmpro-series.php:565
 #: pmpro-series.php:600
 #: pmpro-series.php:612
+#: pmpro-series.php:615
 msgid "View Documentation"
 msgstr ""
 
@@ -447,6 +454,7 @@ msgstr ""
 #: pmpro-series.php:565
 #: pmpro-series.php:600
 #: pmpro-series.php:612
+#: pmpro-series.php:615
 msgid "Docs"
 msgstr ""
 
@@ -454,6 +462,7 @@ msgstr ""
 #: pmpro-series.php:566
 #: pmpro-series.php:601
 #: pmpro-series.php:613
+#: pmpro-series.php:616
 msgid "Visit Customer Support Forum"
 msgstr ""
 
@@ -461,16 +470,17 @@ msgstr ""
 #: pmpro-series.php:566
 #: pmpro-series.php:601
 #: pmpro-series.php:613
+#: pmpro-series.php:616
 msgid "Support"
 msgstr ""
 
 #. Plugin Name of the plugin
-#: pmpro-series.php
+#: pmpro-series.php:3
 msgid "Paid Memberships Pro - Series"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-series.php
+#: pmpro-series.php:5
 msgid "Drip feed content to your members over the course of their membership. Serializes content by # of days post-registration."
 msgstr ""
 
@@ -499,9 +509,10 @@ msgid "Membership Required"
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-new-content.php:61
-#: pmpro-series.php:535
 #: classes/email-templates/class-pmpro-email-template-new-content.php:65
+#: pmpro-series.php:535
 #: pmpro-series.php:547
+#: pmpro-series.php:550
 msgid "This email is sent to users when new content is available in a series."
 msgstr ""
 
@@ -539,6 +550,7 @@ msgstr ""
 
 #: pmpro-series.php:549
 #: pmpro-series.php:561
+#: pmpro-series.php:564
 msgid "New content is available at !!sitename!!."
 msgstr ""
 
